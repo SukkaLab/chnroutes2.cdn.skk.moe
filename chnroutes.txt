@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Optimized CHNRoutes - China IPv4 CIDRs
-# Last Updated: 2026-12-18T12:08:20.192Z
-# Size: 3855
+# Last Updated: 2026-12-18T18:40:36.700Z
+# Size: 3856
 # License: CC BY-SA 2.0 + MIT
 # Homepage: https://github.com/SukkaW/chnroutes2-optimized
 # GitHub: https://github.com/SukkaW/chnroutes2-optimized
@@ -1163,6 +1163,7 @@
 103.196.64.0/24
 103.196.88.0/21
 103.197.228.0/22
+103.198.60.0/23
 103.198.124.0/22
 103.200.136.0/21
 103.200.144.0/21
